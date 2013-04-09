@@ -1,4 +1,4 @@
-# Welcome to the BNote Wiki!
+#Welcome to the BNote Wiki!
 
 This open source project's aim is to build a band management software for small music ensembles such as jazz combos, classical music groups, bigbands, funk bands, rock bands - you name it. The software is mainly developed in PHP with HTML5, CSS3 and JavaScript. However, the mobile parts of this application can also be in other programming languages.
 
