@@ -1,6 +1,6 @@
 To install the software you need to fullfil the following requirements:
 * Apache 2 Webserver with at least 20mb HDD space
-* PHP 5.1.2 or higher installed on the webserver
+* PHP 5.1.2 (for version <2.3), PHP 5.2 (since version 2.3) or higher installed on the webserver
 * .htaccess usage activated, i.e. ModRewrite on
 * File access to the webserver, e.g. using FTP
 * HTTP(s) access to the webserver, e.g. using your browser
