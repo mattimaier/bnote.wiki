@@ -1,4 +1,3 @@
-# Mailing in BNote
 All mails in BNote 3 and above are handled by one central class called `Mailing` in `src/logic/mailing.php`. The API should seem obvious to you, but the usage of mail templates and parameters may not be, thus here is the documentation.
 
 ## Mail Templates
