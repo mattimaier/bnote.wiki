@@ -6,7 +6,7 @@ To install the software you need to fullfil the following requirements:
 * HTTP(s) access to the webserver
 * MySQL 5.1 or higher Database Server
 
-## Ensemble Installation
+## Installation
 
 1. Upload the files to your server. Make sure the .htaccess files have been uploaded and they are working.
 2. Open your browser and navigate to the address where you setup the software. In case you were successful installing the software, you should see the installation wizzard.
