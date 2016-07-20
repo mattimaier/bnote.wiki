@@ -8,6 +8,7 @@ To install the software you need to fullfil the following requirements:
 
 ## Get BNote Running
 This is how you get BNote to run on your webserver:
+
 1. Download the latest release zip
 2. Extract the zip
 3. Upload the files to your server.
@@ -25,6 +26,7 @@ This key is needed to display locations on a map, e.g. in the locations and star
 
 ### ATrigger.com Keys and Setup
 This service is needed so BNote can send notifications to users to remind them about telling if they participate in a rehearsal/concert and if they have voted so far.
+
 1. Go to http://atrigger.com/
 2. Create an account
 3. Insert the API Key and Secret in the Configuration
