@@ -19,6 +19,7 @@ This is how you get BNote to run on your webserver:
 
 ### Google Maps API Key
 This key is needed to display locations on a map, e.g. in the locations and start module.
+
 1. Go to https://console.developers.google.com and login with your Google Account (or create one if you don't have one)
 2. Create a new project to receive a fresh API Key
 3. Enable the "Google Static Maps API" and the "Google Maps JavaScript API"
