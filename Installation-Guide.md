@@ -1,11 +1,15 @@
 To install the software you need to fullfil the following requirements:
-* Apache 2 Webserver with at least 20mb HDD space
-* PHP 5.1.2 (for version <2.3), PHP 5.3 (since version 2.4) or higher installed on the webserver
-* .htaccess usage activated, i.e. ModRewrite on
+* Apache HTTPd 2 Webserver with at least 100mb disc space
+* PHP 5.1.2 (for version <2.3), PHP >=5.3 (since version 2.4) or higher installed on the webserver
+* .htaccess usage activated, i.e. mod_rewrite on
 * File access to the webserver, e.g. using FTP
-* HTTP(s) access to the webserver, e.g. using your browser
+* HTTP(s) access to the webserver
 * MySQL 5.1 or higher Database Server
 
+## Ensemble Installation
+todo
+
+## Development Setup
 For local installations of the software on your computer (e.g. for development purposes) please install the components mentioned above separately or use XAMPP or similar software.
 
 Once you have set up your server system, clone the repository to your local disk. The proceed as follows:
@@ -15,8 +19,3 @@ Once you have set up your server system, clone the repository to your local disk
 
 ### Patch, Hotfix, Update, Addons Installation
 In the releases folder of this repository you can find a set of updates, addons, patches, hotfixes and more. To install them, download the zip file and read the instructions in the readme.txt file. There it's described how to install the update/patch/fix/addon.
-
-### WebApp Installation
-A release of the jQuery Mobile WebApp can also be found in the releases folder. Download it, unzip it, upload it to the server and make sure the following two variables in the main.js file are set correctly:
-* `srv_url` on line 2: Set it to the Base URL of your BNote installation
-* `srv_location` on line 3: Set it to the folder location where the bna-json.php file is. This file conatins the interface implementation of the REST API for the app.
