@@ -15,4 +15,5 @@ Es wurden Attribute ausgewählt um den Inhalt der Entität klarer zu machen.
 
 Dabei nehmen die Attribute "otype" und "oid" eine besondere Stellung ein.
 Sie beschreiben das Verhältnis einer Entität zu einer von bis zu 6 anderen Entitäten.
-Dabei beschreibt "otype" die andere Entität mit einem Großbuchstaben, bsw. "C" für Konzert, "B" für Reservierungen
+Dabei beschreibt "otype" die andere Entität mit einem Großbuchstaben, bsw. "C" für Konzert, "B" für Reservierungen.
+
