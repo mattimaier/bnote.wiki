@@ -6,9 +6,13 @@ Ingesamt besteht die BNote Datenbank aus 51 Tabellen.
 
 
 Davon sind 31 Entitäten (im Modell orange markiert) und ihre Attribute (gelb markiert).
-Deutlich erkennbar sind die Hauptentitäten: contact, user, song, concert, rehearsal und tour.
+
+Deutlich erkennbar sind die Hauptentitäten: "contact", "user", "song", "concert", "rehearsal" und "tour".
 
 Hinweis:
-Im Modell sind nicht alle Attribute abgebildet um ein gewisses Maß an übersichtlichkeit zu erhalten.
-Es wurden nur eine Attribute ausgewählt um den Inhalt der Entität klarer zu machen.
+Im Modell sind nicht alle Attribute abgebildet um ein gewisses Maß an Übersichtlichkeit zu erhalten.
+Es wurden Attribute ausgewählt um den Inhalt der Entität klarer zu machen.
 
+Dabei nehmen die Attribute "otype" und "oid" eine besondere Stellung ein.
+Sie beschreiben das Verhältnis einer Entität zu einer von bis zu 6 anderen Entitäten.
+Dabei beschreibt "otype" die andere Entität mit einem Großbuchstaben, bsw. "C" für Konzert, "B" für Reservierungen
