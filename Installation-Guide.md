@@ -25,14 +25,6 @@ This key is needed to display locations on a map, e.g. in the locations and star
 3. Enable the "Google Static Maps API" and the "Google Maps JavaScript API"
 4. Copy your API Key into the configuration of BNote.
 
-### ATrigger.com Keys and Setup
-This service is needed so BNote can send notifications to users to remind them about telling if they participate in a rehearsal/concert and if they have voted so far.
-
-1. Go to http://atrigger.com/
-2. Create an account
-3. Insert the API Key and Secret in the Configuration
-4. Upload the ATriggerDevice.txt file to the root of your server. So if you run BNote here: http://my.server.com/BNote you have to upload this file to my.server.com's root directory.
-
 ## Development Setup
 For local installations of the software on your computer (e.g. for development purposes) please install the components mentioned above separately or use XAMPP or similar software.
 
