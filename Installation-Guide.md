@@ -15,7 +15,7 @@ This is how you get BNote to run on your webserver:
 4. Open your browser and navigate to the address where you uploaded the files.
 5. In case you were successful installing the software, you should see the installation wizzard. Just go through.
 6. After finishing the installation wizzard, make sure to delete the `install.php` file.
-7. Login to BNote as the admin user and go to "Konfiguration". Add the Google Maps and the ATrigger.com Keys if you want to use these features.
+7. Login to BNote as the admin user and go to "Konfiguration". Add the Google Maps Key if you want to use this feature.
 
 ### Google Maps API Key
 This key is needed to display locations on a map, e.g. in the locations and start module.
