@@ -21,22 +21,24 @@ Zusätzlich kann jeder Benutzer (auch der Administrator) persönliche Daten in B
 Neben Daten über die Benutzer von BNote, können auch andere Kontakte wie z.B. Veranstalter, Aushilfen, etc. erfasst werden. Welche Daten erfasst werden obliegt dem Betreiber von BNote selbst.
 
 ### Zweck der Datenverarbeitung
-* Daten zu Benutzern werden benötigt, sodass Gruppenmitglieder untereinander Kontakt aufnehmen können um beispielsweise vor einer Veranstaltung den Treffpunkt auszumachen
-* Daten von anderen Kontakten werden für Direktmarketing und für Rückfragen zu Veranstaltungen, Aushilfen und Agenten benötigt
+Daten zu Benutzern werden benötigt, sodass Gruppenmitglieder untereinander Kontakt aufnehmen können um beispielsweise vor einer Veranstaltung den Treffpunkt auszumachen. Daten von anderen Kontakten werden für Direktmarketing und für Rückfragen zu Veranstaltungen, Aushilfen und Agenten benötigt.
 
 ### Dauer der Datenverarbeitung
 Für die Dauer des Betriebs von BNote werden die Daten auf einem Datenbankserver gespeichert.
 
 ## Wer hat Einsicht in die Daten?
-* Ein Datenbankadministrator hat auf alle Daten Zugriff mit Ausnahme der Benutzerpasswörter. Diese werden verschlüsselt in der Datenbank aufbewahrt.
-* Ein BNote-Administrator hat Zugriff auf alle Daten in BNote und kann Passwörter zurücksetzen und sich damit Zugriff auf ein Benutzerkonto verschaffen. Außerdem kann ein BNote-Administrator Benutzerkonten sperren und Daten löschen.
-* Ein regulärer BNote-Benutzer (auch "Mitglied" genannt) kann nur auf seine eigenen persönlichen Daten zugreifen und diese auch ändern. Des weiteren hat er Zugriff auf folgende personenbezogenen Daten anderer Mitgliedern sofern diese der gleichen Gruppe zugeordnet sind, mindestens eine Probenphase, eine Tour, ein Konzert oder eine Probe teilen:
-** Vorname, Nachname, Spitzname
-** Telefon-, Mobil-, Fax und geschäftliche Rufnummer
-** Anschrift: Straße, PLZ, Stadt
-** Instrument
-** Geburtstag
-* Ein BNote-Administrator kann Benutzern weitere Rechte einräumen, sodass diese weitere Kontaktdaten einsehen und verändern können. Hierfür existiert ein gesondertes Berechtigungssystem.
+Ein Datenbankadministrator hat auf alle Daten Zugriff mit Ausnahme der Benutzerpasswörter. Diese werden verschlüsselt in der Datenbank aufbewahrt.
+
+Ein BNote-Administrator hat Zugriff auf alle Daten in BNote und kann Passwörter zurücksetzen und sich damit Zugriff auf ein Benutzerkonto verschaffen. Außerdem kann ein BNote-Administrator Benutzerkonten sperren und Daten löschen.
+
+Ein regulärer BNote-Benutzer (auch "Mitglied" genannt) kann nur auf seine eigenen persönlichen Daten zugreifen und diese auch ändern. Des weiteren hat er Zugriff auf folgende personenbezogenen Daten anderer Mitgliedern sofern diese der gleichen Gruppe zugeordnet sind, mindestens eine Probenphase, eine Tour, ein Konzert oder eine Probe teilen:
+* Vorname, Nachname, Spitzname
+* Telefon-, Mobil-, Fax und geschäftliche Rufnummer
+* Anschrift: Straße, PLZ, Stadt
+* Instrument
+* Geburtstag
+
+Ein BNote-Administrator kann Benutzern weitere Rechte einräumen, sodass diese weitere Kontaktdaten einsehen und verändern können. Hierfür existiert ein gesondertes Berechtigungssystem.
 
 ## Wie werden die Daten geschützt? Welche Sicherheitsmaßnahmen sind zu beachten?
 Prinzipiell sollte der BNote-Betreiber die Sicherheitshinweise (im System, nach Anmeldung des Administrators unter Hilfe > Sicherheitshinweise) beachten und umsetzen. Danach wird die Kommunikation zwischen dem BNote Server und den Endgeräten über HTTPS geschützt. Außerdem werden die Passwörter mit einem individuellen Schlüssel/Salt verschlüsselt. Innerhalb von BNote ist in den Hilfeseiten dokumentiert wie das Berechtigungs- und Sicherheitssystem von BNote funktioniert und konfiguriert wird.
