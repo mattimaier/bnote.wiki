@@ -6,7 +6,7 @@ Bei der Installation von BNote kann der Administrator selbst entscheiden wie vie
 * Anschrift: Straße, PLZ, Ort
 * Telefonnummer, Website/URL, E-Mail-Adresse
 
-Zusätzlich kann jeder Benutzer (auch der Administrator) persönliche Daten in BNote erfassen. Folgende Felder stehen hierfür zur Verfügung:
+Zusätzlich kann jeder Benutzer (auch der Administrator) **persönliche Daten** in BNote erfassen. Folgende Felder stehen hierfür zur Verfügung:
 * Vorname, Nachname, Spitzname
 * Telefonnummern: Telefon, Fax, Mobil, Geschäftlich
 * E-Mail-Adresse und Website-URL
