@@ -1,6 +1,6 @@
 To install the software you need to fullfil the following requirements:
 * Apache HTTPd 2 Webserver with at least 100mb disc space
-* PHP 5.1.2 (for version <2.3), PHP >=5.3 (since version 2.4) or higher installed on the webserver
+* PHP 5.1.2 (for version <2.3), PHP >=5.3 (version 2.4 - 3.2), PHP >= 5.6 or 7 (version 3.2 or higher) installed on the webserver
 * .htaccess usage activated, i.e. mod_rewrite on
 * File access to the webserver, e.g. using FTP
 * HTTP(s) access to the webserver
