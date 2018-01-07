@@ -1,4 +1,4 @@
-All mails in BNote 3 and above are handled by one central class called `Mailing` in `src/logic/mailing.php`. The API should seem obvious to you, but the usage of mail templates and parameters may not be, thus here is the documentation.
+All mails in BNote 3.0.0 and above are handled by one central class called `Mailing` in `src/logic/mailing.php`. The API should seem obvious to you, but the usage of mail templates and parameters may not be, thus here is the documentation.
 
 ## Mail Templates
 In `data/mail_template.html` is the base template for all mails issued by BNote. You can edit it in plain HTML/CSS if you want to change the layout, colors, etc. This file is read in the `Mailing` class and all its parameters are replaced by the given values.
