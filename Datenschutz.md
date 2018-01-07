@@ -43,5 +43,5 @@ Ein BNote-Administrator kann Benutzern weitere Rechte einräumen, sodass diese w
 ## Wie werden die Daten geschützt? Welche Sicherheitsmaßnahmen sind zu beachten?
 Prinzipiell sollte der BNote-Betreiber die Sicherheitshinweise (im System, nach Anmeldung des Administrators unter Hilfe > Sicherheitshinweise) beachten und umsetzen. Danach wird die Kommunikation zwischen dem BNote Server und den Endgeräten über HTTPS geschützt. Außerdem werden die Passwörter mit einem individuellen Schlüssel/Salt verschlüsselt. Innerhalb von BNote ist in den Hilfeseiten dokumentiert wie das Berechtigungs- und Sicherheitssystem von BNote funktioniert und konfiguriert wird.
 
-## Wie kann jedes Ensemble-Mitglied seine Daten löschen?
+## Wie kann jedes Ensemble-Mitglied seine Daten bearbeiten/einsehen/löschen?
 Jeder Benutzer hat nach Anmeldung über seinen Namen bzw. die Schaltfläche "Kontaktdaten" die Möglichkeit zu entscheiden welche Daten er teilen möchte. Im Extremfall ist nur ein Name zu vergeben. Wird dies nicht getan, ist der Zweck von BNote - eine gemeinsame Plattform für die Ensembleorganisation zu schaffen - nichtig.
