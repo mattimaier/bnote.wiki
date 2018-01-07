@@ -1,0 +1,1 @@
+Stand: 07.01.2018, BNote Version 3.3.0
