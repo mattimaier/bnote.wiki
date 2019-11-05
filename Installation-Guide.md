@@ -32,3 +32,7 @@ Once you have set up your server system, clone the repository. Then you need to 
 
 ## Patch, Hotfix, Update, Addons Installation
 In the releases folder of this repository you can find a set of updates, addons, patches, hotfixes and more. To install them, download the zip file and read the instructions in the readme.txt file. There it's described how to install the update/patch/fix/addon.
+In general you can follow these steps:
+* Check which version you have! Make sure you upgrade only step-by-step, i.e. from version 3.2.0 to 3.2.1, then to 3.2.2, then to 3.3.0 not directly from 3.2.0 to 3.3.0
+* Unzip the update package, upload its content on your server
+* If a update_db.php script is present in the patch folder, execute it after copying the files.
