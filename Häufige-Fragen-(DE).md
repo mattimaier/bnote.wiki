@@ -84,7 +84,7 @@ Es gibt diverse Möglichkeiten BNote anzupassen:
  * **Kalenderintegration**: Über einen webcal-Link kann der individuelle BNote-Kalender in andere Anwendungen integriert werden. Dies ist v.a. zur Integration im Google Kaleder unter Android oder in die Kalender App unter iOS/iPad OS/MacOs/Windows interessant.
  * **Website API (BNI)**: Unter src/export/bni-xml.php (XML) oder src/export/bni.php (JSON) existiert eine _Public API_ die BNote Daten in eine Website integrieren lässt: Galerien abrufen, Bilder (und Thumbnails) abrufen, Dynamischer (HTML) Inhalt abrufen. Diese Inhalte (Bilder, Galerien und Seiten) können im Website Module verwaltet werden.
 
-**Rest API (BNA)*** 
+**Rest API (BNA)**
 Unter BNote/src/export/bna-docu.html gibt es eine Dokumentation einer sehr einfachen REST API für BNote. Diese unterstützt XML und JSON. Aus Sicherheitsgründen ist diese API jedoch nur im lokalen Netz zu empfehlen.
 
 Die Erweiterung von BNote ist programmatisch auch möglich. Hierzu lese bitte den [Entwicklungs Guide](https://github.com/mattimaier/bnote/wiki/Custom-Extensions). Bei programmatischen Erweiterungen ist die Lizenz GPLv3 zu beachten.
