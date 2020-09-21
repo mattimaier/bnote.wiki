@@ -1,1 +1,1 @@
-Stand: 05.11.2019, BNote Version 3.4.2
+Stand: 21.09.2020, BNote Version 3.4.4
