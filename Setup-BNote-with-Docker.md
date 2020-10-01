@@ -10,15 +10,14 @@ Let's get started:
 3. Change the docker-compose.yml file with a sensible password for the database ROOT and bnote user.
 4. Build the BNote docker image: `docker build .` This could take a bit...
 5. Start two containers (one is bnote itself, the other one the database) using docker-compose: `docker-compose up`
-6. Wait for the entire thing to start. Now enter in your browser: [http://localhost/BNote] (http://localhost/BNote)
+6. Wait for the entire thing to start. Now enter in your browser: http://localhost/BNote
 
 # Troubleshoot
 Quite a few things can go wrong. Here are some common issues:
 
 ### Browser doesn't load BNote
-At first try [http://localhost/bnote] (http://localhost/bnote) with lower case letters - just in case. Then it could be that port 80 is already bound. Stop the containers by entering `docker-compose stop`, then change the external port in the docker-compose.yml file to something that is not used on your machine already, e.g. 8088 and bring the containers up again.
+At first try http://localhost/bnote with lower case letters - just in case. Then it could be that port 80 is already bound. Stop the containers by entering `docker-compose stop`, then change the external port in the docker-compose.yml file to something that is not used on your machine already, e.g. 8088 and bring the containers up again.
 
 ### You get the following error when you start BNote:
 `Warning: mysqli_connect(): (HY000/2002): No such file or directory in /var/www/html/BNote/src/data/database.php on line 35`
-This is caused by the database driver of BNote not being able to connect to the database. Please start the setup again and make sure your BNote/bnote/config directory has no database.xml file yet:
-[http://localhost/BNote/install.php] (http://localhost/BNote/install.php)
+This is caused by the database driver of BNote not being able to connect to the database. Please start the setup again and make sure your BNote/bnote/config directory has no database.xml file yet: http://localhost/BNote/install.php
