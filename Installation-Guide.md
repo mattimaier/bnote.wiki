@@ -25,10 +25,24 @@ This key is needed to display locations on a map, e.g. in the locations and star
 3. Enable the "Google Static Maps API" and the "Google Maps JavaScript API"
 4. Copy your API Key into the configuration of BNote.
 
+### File and folder permissions on Linux / MacOS
+If you are using Mac OS, Linux or alike make sure the permissions on the files are correct. Here is an overview of how it should be:
+* 770 config/		with the group being the apache runtime user-group
+* 755 data/ 		with the group being the apache runtime user-group
+* 775 data/members	with the group being the apache runtime user-group
+* 775 data/programs	with the group being the apache runtime user-group
+* 775 data/share	with the group being the apache runtime user-group
+
+**In addition, make sure your web server does not allow to execute script files like PHP or CGI within the data/ directory.**
+
 ## Development Setup
 For local installations of the software on your computer (e.g. for development purposes) please install the components mentioned above separately or use XAMPP or similar software.
 
 Once you have set up your server system, clone the repository. Then you need to remove the BNote/config files and you can remove whatever unnecessary data is in BNote/data/*.
+
+### Note on Database Installation
+If the database.xml configuration file is present, the database will not be initialized. Therefore remove the file and enter
+the configuration parameters manually in the form to activate the installation.
 
 ## Patch, Hotfix, Update, Addons Installation
 In the releases folder of this repository you can find a set of updates, addons, patches, hotfixes and more. To install them, download the zip file and read the instructions in the readme.txt file. There it's described how to install the update/patch/fix/addon.
